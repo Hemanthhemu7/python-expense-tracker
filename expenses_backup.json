@@ -1,0 +1,21 @@
+
+[
+    {
+        "date": "2026-12-08",
+        "category": "Food",
+        "amount": 100,
+        "description": "Lunch"
+    },
+    {
+        "date": "2026-12-08",
+        "category": "Travel",
+        "amount": 50,
+        "description": "Bus"
+    },
+    {
+        "date": "2026-12-08",
+        "category": "Shopping",
+        "amount": 200,
+        "description": "Notebook"
+    }
+]

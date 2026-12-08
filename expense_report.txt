@@ -1,0 +1,21 @@
+
+
+EXPENSE TRACKER REPORT
+======================
+
+1. Date: 2026-12-08
+   Category: Food
+   Amount: Rs. 100
+   Description: Lunch
+
+2. Date: 2026-12-08
+   Category: Travel
+   Amount: Rs. 50
+   Description: Bus
+
+3. Date: 2026-12-08
+   Category: Shopping
+   Amount: Rs. 200
+   Description: Notebook
+
+Total Expenses: Rs. 350
