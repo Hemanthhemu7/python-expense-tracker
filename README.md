@@ -1,4 +1,4 @@
-#Python Expense Tracker
+# Python Expense Tracker
 
 A beginner-friendly Python project to manage daily expenses using JSON file storage.
 
