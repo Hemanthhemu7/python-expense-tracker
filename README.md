@@ -1,12 +1,12 @@
-Python Expense Tracker
+#Python Expense Tracker
 
 A beginner-friendly Python project to manage daily expenses using JSON file storage.
 
-About the Project
+##About the Project
 
 The Python Expense Tracker helps users record, manage, update, delete, and track their daily expenses. It stores expense data in JSON files so that the information remains available after closing the program.
 
-Features
+##Features
 
 - Add new expenses
 - View all expenses
@@ -21,7 +21,7 @@ Features
 - Restore expense data
 - Input validation and error handling
 
-Technologies Used
+##Technologies Used
 
 - Python
 - JSON
@@ -30,7 +30,7 @@ Technologies Used
 - "datetime" module
 - "shutil" module
 
-Project Files
+##Project Files
 
 expense-tracker/
 │
@@ -40,7 +40,7 @@ expense-tracker/
 ├── expense_report.txt
 └── README.md
 
-How to Run
+##How to Run
 
 1. Install Python 3.
 2. Download or clone this repository.
@@ -49,13 +49,13 @@ How to Run
 
 python expense_tracker.py
 
-Data Storage
+##Data Storage
 
 - "expenses.json" stores expense records.
 - "expenses_backup.json" stores backup data.
 - "expense_report.txt" contains the exported expense report.
 
-Sample Expense Data
+##Sample Expense Data
 
 [
   {
@@ -66,7 +66,7 @@ Sample Expense Data
   }
 ]
 
-Learning Outcomes
+##Learning Outcomes
 
 - Python functions
 - Lists and dictionaries
@@ -76,7 +76,7 @@ Learning Outcomes
 - Data validation
 - Backup and restore operations
 
-Author
+##Author
 
 Hemanth M.
 
@@ -84,8 +84,8 @@ BCA Student | Python Beginner | Fresher
 
 GitHub: https://github.com/hemanth7406
 
-Portfolio: https://hemanth7406.github.io
+Portfolio: https://hemanthhemu7.github.io
 
-Project Status
+##Project Status
 
 Completed – Python Expense Tracker
