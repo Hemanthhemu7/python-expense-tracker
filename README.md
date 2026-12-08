@@ -82,7 +82,7 @@ Hemanth M.
 
 BCA Student | Python Beginner | Fresher
 
-GitHub: https://github.com/hemanth7406
+GitHub: https://github.com/Hemanthhemu7
 
 Portfolio: https://hemanthhemu7.github.io
 
