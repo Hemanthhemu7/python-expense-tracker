@@ -1,5 +1,7 @@
 # Python Expense Tracker
 
+[![CI](https://github.com/Hemanthhemu7/python-expense-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/Hemanthhemu7/python-expense-tracker/actions/workflows/ci.yml)
+
 A command-line Expense Tracker built with Python 3 to record, view, search, update, delete, summarize, and back up daily expenses using JSON file storage.
 
 ## Features
@@ -22,6 +24,8 @@ A command-line Expense Tracker built with Python 3 to record, view, search, upda
 
 ```text
 python-expense-tracker/
+├── .github/workflows/ci.yml
+├── tests/test_expense_tracker.py
 ├── expense_tracker.py
 ├── expenses.json
 ├── expenses_backup.json
@@ -39,6 +43,13 @@ python expense_tracker.py
 ```
 
 No external packages are required — Python 3.8 or newer is sufficient.
+
+## Run Tests
+
+```bash
+pip install pytest
+python -m pytest -v
+```
 
 ## Sample Expense Record
 
